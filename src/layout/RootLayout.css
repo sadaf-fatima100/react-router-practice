@@ -1,0 +1,19 @@
+/* RootLayout / App container styling */
+
+main {
+    min-height: calc(100vh - 70px); /* Navbar height ko consider kar ke remaining height */
+    display: flex;
+    justify-content: center; /* horizontal center */
+    align-items: flex-start;    /* vertical center */
+    padding: 20px;
+    text-align: center;
+}
+  
+  /* Optional: App-wide container for pages */
+  .page-container {
+    width: 100%;
+    max-width: 1200px; /* responsive max width */
+    margin: 0 auto;
+    
+  }
+  
